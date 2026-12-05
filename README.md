@@ -1,6 +1,8 @@
 VIDEO GENERATION PIPELINE
 =========================
 
+ORIGINAL DOCUMENT - https://docs.google.com/document/d/1mYeOWbU-HK35aBE8wPzlmxEm9wGRDBTcqSTq_3EKHAg/edit?tab=t.0#heading=h.s6i2ucgv106r
+
 Master SOP & Technical Blueprint
 --------------------------------
 
